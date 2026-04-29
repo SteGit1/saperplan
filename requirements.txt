@@ -1,0 +1,20 @@
+# SAPER frontend requirements
+#
+# This is a Node.js/Vite frontend project. Python packages are not required.
+# Use package.json and package-lock.json as the authoritative dependency manifest.
+
+Node.js >= 20.19.0
+npm >= 10.0.0
+
+Runtime dependencies are installed with:
+npm install
+
+Primary project dependencies:
+Vue 3
+TypeScript
+Vite
+Vue Router
+Pinia
+Vuetify 3
+@vueuse/core
+
